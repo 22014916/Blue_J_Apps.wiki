@@ -82,3 +82,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
+
+Evaluation
+- I believe that the app is not that versatile for users to use and would recommend if there were was the ability for the user 
+  to enlist new products themselves instead of working with already added products.
+- The program doesnt have enough functions to be able to satisfy user needs.
+- 
