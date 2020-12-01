@@ -89,4 +89,5 @@ Evaluation
 - The program doesn't have enough functions to be able to satisfy user needs.
 - Sell option should have both the name and id option in case of duplicate names of certain products.
 - Blue Jay is a very buggy app and the user interface is not very good and user-friendly
-- BlueJay doesn't offer a versatile code menu and the tools are very hard to use when doing Java OOP
+- BlueJay doesn't offer a versatile code menu and the tools are very hard to use when doing Java OOP and can have problems with refractoring.
+
