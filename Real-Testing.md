@@ -69,11 +69,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 10 | Print All Products | Print Chosen | all products listed |  | |
 | 11 | Deliver Product | id = 1,<br/> amount = 1 | quantity = 1 | Product delivered | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 13 | Sell Product | id = 2,<br/> amount = 3 | quantity = 3 |  | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | ID = 2 | 1 Product Listed |  | |
-| 17 | Low Stock | amount =  | 3 Products Listed |  | |
+| 17 | Low Stock | amount = 0  | All  Products Listed that are low |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
