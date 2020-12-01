@@ -86,5 +86,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 Evaluation
 - I believe that the app is not that versatile for users to use and would recommend if there were was the ability for the user 
   to enlist new products themselves instead of working with already added products.
-- The program doesnt have enough functions to be able to satisfy user needs.
-- 
+- The program doesn't have enough functions to be able to satisfy user needs.
+- Sell option should have both the name and id option in case of duplicate names of certain products.
+- Blue Jay is a very buggy app and the user interface is not very good and user-friendly
+- BlueJay doesn't offer a versatile code menu and the tools are very hard to use when doing Java OOP
