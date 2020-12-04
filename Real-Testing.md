@@ -62,18 +62,18 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | id = 113,<br/> Name = "Samsung galaxy s11" | Product added | Product added | |
 | 04 | Add Product | id = 114,<br/> Name = "Samsung Galaxy S9" | Product added |Product added  | |
 | 05 | Add Product | id = 115,<br/> Name = "Nokia Lumia" | Product added | Product added | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 06 | Add Product<br/>(duplicate ID) | id = 111,<br/> name = "Nokia Brick" | Error Message |  |  |
 | 07 | Add Product<br/>(Nokia Brick) | <br/> name = "" | Product added |  | |
-| 08 | Remove Product | id = 1| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
+| 08 | Remove Product | id = 1| Product removed | Nokia Brick stock level: has been removed | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product ID 203 Not found | |
 | 10 | Print All Products | Print Chosen | all products listed |  | |
 | 11 | Deliver Product | id = 1,<br/> amount = 1 | quantity = 1 | Product delivered | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 555,<br/>amount = 555 | Error Message |  | |
 | 13 | Sell Product | id = 2,<br/> amount = 3 | quantity = 3 |  | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | ID = 2 | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 0  | All  Products Listed that are low |  | |
+| 16 | Search Product | ID = 2 | 1 Product Listed | Iphone X | |
+| 17 | Low Stock | amount = 0  | All  Products Listed that are low | Attempt to sell an out of stock item | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
