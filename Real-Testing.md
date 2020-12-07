@@ -57,22 +57,22 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Nokia Brick" | Product added | Product added | |
-| 02 | Add Product | id = 112,<br/> Name = "Iphone X" | Product added | Product added | |
-| 03 | Add Product | id = 113,<br/> Name = "Samsung galaxy s11" | Product added | Product added | |
-| 04 | Add Product | id = 114,<br/> Name = "Samsung Galaxy S9" | Product added |Product added  | |
-| 05 | Add Product | id = 115,<br/> Name = "Nokia Lumia" | Product added | Product added | |
-| 06 | Add Product<br/>(duplicate ID) | id = 111,<br/> name = "Nokia Brick" | Error Message |  |  |
+| 01 | Add Product | id = 0,<br/> Name = "Nokia Brick" | Product added | Product added | |
+| 02 | Add Product | id = 1,<br/> Name = "Iphone X" | Product added | Product added | |
+| 03 | Add Product | id = 2,<br/> Name = "Samsung galaxy s11" | Product added | Product added | |
+| 04 | Add Product | id = 3,<br/> Name = "Samsung Galaxy S9" | Product added |Product added  | |
+| 05 | Add Product | id = 4,<br/> Name = "Nokia Lumia" | Product added | Product added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 0,<br/> name = "Nokia Brick" | Error Message |  |  |
 | 07 | Add Product<br/>(Nokia Brick) | <br/> name = "" | Product added |  | |
-| 08 | Remove Product | id = 1| Product removed | Nokia Brick stock level: has been removed | |
+| 08 | Remove Product | id = 0| Product removed | Nokia Brick stock level: has been removed | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product ID 203 Not found | |
 | 10 | Print All Products | Print Chosen | all products listed |  | |
 | 11 | Deliver Product | id = 1,<br/> amount = 1 | quantity = 1 | Product delivered | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 555,<br/>amount = 555 | Error Message |  | |
-| 13 | Sell Product | id = 2,<br/> amount = 3 | quantity = 3 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | ID = 2 | 1 Product Listed | Iphone X | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 2,<br/>amount = 2 | Error Message |  | |
+| 13 | Sell Product | id = 2,<br/> amount = 1 | quantity = 1 |  | |   
+| 14 | Sell Product<br/>(> stock) | id = 2,<br/> amount = 10 | Sold one |  | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 2,<br/> quantity = -2 | Sold nothing |  | |   
+| 16 | Cant be done
 | 17 | Low Stock | amount = 0  | All  Products Listed that are low | Attempt to sell an out of stock item | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
@@ -84,10 +84,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 * Stock manager provide access to the Stock ArrayList
 
 Evaluation
-- I believe that the app is not that versatile for users to use and would recommend if there were was the ability for the user 
-  to enlist new products themselves instead of working with already added products.
-- The program doesn't have enough functions to be able to satisfy user needs.
-- Sell option should have both the name and id option in case of duplicate names of certain products.
-- Blue Jay is a very buggy app and the user interface is not very good and user-friendly
-- BlueJay doesn't offer a versatile code menu and the tools are very hard to use when doing Java OOP and can have problems with refractoring.
+- No addresses of the suppliers
+- There is no file saving
+- There is also no file loading
+- There is no product specifications
+- We don't know how much the product is
 
